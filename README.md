@@ -1,1 +1,7 @@
-A CNN and open cv based model that identify  the food in front of the camera and give the nutrients and calories  present in 100g of the food 
+# NutriSnap
+
+Use computer vision to identify food and estimate calories and nutrients.
+
+## Explore the source
+
+[`TrainModel on R.R`](TrainModel%20on%20R.R) · [`main.py`](main.py) · [`model_prediction.R`](model_prediction.R) · [`server.R`](server.R)
